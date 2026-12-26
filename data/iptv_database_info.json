@@ -638,10 +638,10 @@
     "commented_urls": [],
     "width": 1920,
     "height": 1080,
-    "fps": 0.0,
+    "fps": 30.0,
     "codec": "h264",
-    "bitrate": "1918542",
-    "working": false
+    "bitrate": "2001919",
+    "working": true
   },
   {
     "tvg-id": "Cinemax.HD.us2",
